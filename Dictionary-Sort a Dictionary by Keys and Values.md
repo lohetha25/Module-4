@@ -31,8 +31,6 @@ To write a Python program that sorts a dictionary's:
 
 ## 🧪Program
 
-*AI-assisted reference solution for learning and practice.*
-
 ```python
 dictionary = {"c": "mango", "a": "pear", "b": "apple"}
 by_keys = dict(sorted(dictionary.items()))

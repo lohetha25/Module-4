@@ -12,8 +12,6 @@ To write a Python program that handles an **IndexError** when trying to access a
 
 ## 🧾 Program
 
-*AI-assisted reference solution for learning and practice.*
-
 ```python
 list1 = [10, 20, 30]
 try:

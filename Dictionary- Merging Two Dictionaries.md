@@ -11,8 +11,6 @@ To write a Python program that merges **two dictionaries** and combines their ke
 
 ## 🧾 Program
 
-*AI-assisted reference solution for learning and practice.*
-
 ```python
 dict1 = {"pen": 5, "book": 2}
 dict2 = {"book": 4, "pencil": 3}

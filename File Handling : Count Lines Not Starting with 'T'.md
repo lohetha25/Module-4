@@ -13,8 +13,6 @@ To write a Python program that counts the number of lines in a text file `story.
 
 ## 🧾 Program
 
-*AI-assisted reference solution for learning and practice.*
-
 ```python
 count = 0
 with open("story.txt", "r", encoding="utf-8") as file:
