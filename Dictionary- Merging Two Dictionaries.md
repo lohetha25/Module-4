@@ -11,8 +11,24 @@ To write a Python program that merges **two dictionaries** and combines their ke
 
 ## 🧾 Program
 
-Add code here
+*AI-assisted reference solution for learning and practice.*
+
+```python
+dict1 = {"pen": 5, "book": 2}
+dict2 = {"book": 4, "pencil": 3}
+
+def merge():
+    return {**dict1, **dict2}
+
+print(merge())
+```
 
 ## Output
 
+```text
+{'pen': 5, 'book': 4, 'pencil': 3}
+```
+
 ## Result
+
+Unpacking creates a new dictionary; the second dictionary wins on duplicate keys.

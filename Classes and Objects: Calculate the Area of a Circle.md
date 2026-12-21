@@ -12,8 +12,40 @@ To write a Python program that calculates the **area of a circle** based on the 
 
 ## 🧾 Program
 
-Add code here
+*AI-assisted reference solution for learning and practice.*
+
+```python
+from math import pi
+
+radius = float(input("Radius: "))
+
+class cse:
+    def mech(self, r):
+        if r < 0:
+            raise ValueError("Radius cannot be negative")
+        return pi * r ** 2
+
+circle = cse()
+try:
+    print(f"Area: {circle.mech(radius):.2f}")
+except ValueError as error:
+    print(error)
+```
 
 ## Output
 
+```text
+Radius: 4
+Area: 50.27
+```
+
+Additional test case:
+
+```text
+Radius: -1
+Radius cannot be negative
+```
+
 ## Result
+
+The instance method uses the area formula and formats the answer to two decimal places.
